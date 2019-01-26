@@ -1,4 +1,4 @@
-package peer
+package peertypes
 
 import (
 	"math/big"

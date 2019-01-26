@@ -1,4 +1,4 @@
-package sync
+package synctypes
 
 import (
 	"errors"
